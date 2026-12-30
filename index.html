@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vineet Kumar — AI platforms, backend and Web3</title>
+<meta name="description" content="Vineet Kumar builds AI-native platforms, scalable backends and decentralised applications.">
+<style>
+:root{--bg:#0a0d16;--alt:#0f1321;--card:#151a2b;--line:#242b42;--text:#eceffa;--muted:#99a2bf;--a:#7c8cff;--b:#34d3c5;--grad:linear-gradient(100deg,var(--a),var(--b))}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:9;background:rgba(10,13,22,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+nav b{font-size:1.1rem;white-space:nowrap}
+nav b span,.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav div{display:flex;gap:24px;color:var(--muted);font-size:.93rem;overflow-x:auto}
+nav div a:hover{color:var(--text)}
+.hero{position:relative;overflow:hidden;padding:96px 0 72px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 420px at 12% 0%,rgba(124,140,255,.22),transparent 70%),radial-gradient(520px 420px at 92% 40%,rgba(52,211,197,.16),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.pill{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:.85rem;color:var(--muted)}
+h1{font-size:clamp(2.3rem,5.6vw,4rem);line-height:1.08;letter-spacing:-.03em;margin:20px 0}
+.lead{color:var(--muted);font-size:1.12rem;max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 24px;border-radius:10px;font-weight:600;border:1px solid var(--line);background:var(--card);transition:.2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.main{background:var(--grad);border:0;color:#080b14}
+.photo{justify-self:center;width:min(320px,100%);aspect-ratio:1;border-radius:32px;padding:3px;background:var(--grad);box-shadow:0 30px 80px -20px rgba(124,140,255,.45)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:29px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stats div{background:var(--card);padding:22px;text-align:center;color:var(--muted);font-size:.9rem}
+.stats strong{display:block;font-size:2rem}
+section{padding:84px 0}
+section.alt{background:var(--alt);border-block:1px solid var(--line)}
+.eyebrow{color:var(--b);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.02em;margin:6px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--a)}
+.card h3{font-size:1.1rem;margin:12px 0 8px}
+.card p{color:var(--muted);font-size:.95rem}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--grad);color:#080b14;display:grid;place-items:center;font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{border:1px solid var(--line);background:rgba(124,140,255,.08);border-radius:99px;padding:3px 12px;font-size:.8rem;color:#c3cbea}
+.timeline{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 40px 32px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 4px var(--bg)}
+.job time{color:var(--b);font-size:.85rem;font-weight:600}
+.job h3{font-size:1.2rem}
+.job h4{color:var(--muted);font-weight:500;font-size:.95rem;margin-bottom:8px}
+.job h4 a{color:var(--a)}
+.job ul{color:var(--muted);padding-left:18px}
+.contact{text-align:center}
+.contact p{color:var(--muted);max-width:520px;margin:-22px auto 0}
+.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px;text-align:center;color:var(--muted);font-size:.88rem}
+@media(max-width:780px){.hero{padding-top:44px}.hero .wrap{grid-template-columns:1fr}.photo{order:-1;width:200px;justify-self:start}.stats{grid-template-columns:repeat(2,1fr)}section{padding:56px 0}nav b{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Vineet<span>.Kumar</span></b>
+  <div><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="pill">Technical Architect · Noida, India</span>
+    <h1>I build <span class="grad">AI-native platforms</span> and the systems behind them.</h1>
+    <p class="lead">I'm Vineet Kumar, a software engineer working across AI agents, backend architecture and blockchain, from first design to production.</p>
+    <div class="btns">
+      <a class="btn main" href="#work">See my work</a>
+      <a class="btn" href="Vineet_Kumar_CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Portrait of Vineet Kumar"></div>
+</div></header>
+
+<div class="wrap">
+  <div class="stats">
+    <div><strong class="grad">8+</strong>years building software</div>
+    <div><strong class="grad">5</strong>companies</div>
+    <div><strong class="grad">AI</strong>agents in production</div>
+    <div><strong class="grad">Web3</strong>DeFi, DID and credentials</div>
+  </div>
+</div>
+
+<section id="about"><div class="wrap">
+  <div class="eyebrow">About</div>
+  <h2>What I do</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">AI</div><h3>AI agents and LLM systems</h3><p>Multi-agent orchestration, RAG pipelines, tool access over MCP and routing across model providers, with evaluation and guardrails.</p></div>
+    <div class="card"><div class="icon">{ }</div><h3>Backend architecture</h3><p>Secure, scalable services with Clean and Hexagonal architecture, domain-driven design, microservices and event-driven patterns.</p></div>
+    <div class="card"><div class="icon">⛓</div><h3>Blockchain and identity</h3><p>Smart contracts, DeFi protocols and decentralised identity using DIDs and Verifiable Credentials.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="work"><div class="wrap">
+  <div class="eyebrow">Projects</div>
+  <h2>Things I've built</h2>
+  <div class="grid">
+    <article class="card"><h3>1Works</h3><p>An AI-native platform for the future of work, where skills and delivery are attested as tamper-proof credentials.</p><div class="tags"><span>NestJS</span><span>Next.js</span><span>Besu</span><span>DID/VC</span></div></article>
+    <article class="card"><h3>Skill Twin agents</h3><p>Personal AI agents that learn how a user works, discover tasks and act on their behalf through multi-step workflows.</p><div class="tags"><span>LangGraph</span><span>MCP</span><span>Google ADK</span></div></article>
+    <article class="card"><h3>BharatBlockchain portal</h3><p>A portal for partners, recruiters and maintainers on the Bharat Blockchain Network.</p><div class="tags"><span>MERN</span><span>Solidity</span><span>GraphQL</span></div></article>
+    <article class="card"><h3>B-ON and Polyversity</h3><p>A developer-centric portal, and an educational metaverse.</p><div class="tags"><span>MEAN/MERN</span><span>Hedera</span></div></article>
+    <article class="card"><h3>Stablecoin and DeFi suite</h3><p>Multi-collateral stablecoin minting, staking, yield farming, money markets and a low-slippage exchange on EVM chains.</p><div class="tags"><span>Solidity</span><span>React</span><span>SubGraph</span></div></article>
+    <article class="card"><h3>PlotX prediction markets</h3><p>Automatic market generation scripts, a dashboard and REST APIs for an Ethereum prediction market product.</p><div class="tags"><span>Ethereum</span><span>Angular</span><span>Node.js</span></div></article>
+    <article class="card"><h3>Vidtext</h3><p>A cross-platform desktop application based on WebRTC.</p><div class="tags"><span>Electron</span><span>WebRTC</span></div></article>
+    <article class="card"><h3>Peer-to-peer lending</h3><p>New features and fixes across the i2i Funding lending platform, with testing infrastructure.</p><div class="tags"><span>Node.js</span><span>Angular</span><span>MySQL</span></div></article>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="eyebrow">Experience</div>
+  <h2>My journey</h2>
+  <div class="timeline">
+    <div class="job"><time>Feb 2026 – Present</time><h3>Technical Architect</h3><h4>1Works · Remote</h4>
+      <ul><li>Architected the platform and its identity layer on DIDs and Verifiable Credentials, anchored to Bharat Works Network (Hyperledger Besu).</li><li>Built the Skill Twin agent layer with LangChain, LangGraph, MCP and Google ADK.</li></ul></div>
+    <div class="job"><time>Sep 2022 – Feb 2026</time><h3>Senior Software Developer</h3><h4><a href="https://idssoft.com/" target="_blank" rel="noopener">IDS (Information Data Systems)</a> · Remote</h4>
+      <ul><li>Developed and deployed the B-ON and BharatBlockchain portals.</li><li>Worked on the Polyversity educational metaverse.</li><li>Member of the organising team for Bharat Blockchain Yatra, a Web3 tech tour.</li></ul></div>
+    <div class="job"><time>Jun 2021 – Aug 2022</time><h3>Full Stack Blockchain Developer</h3><h4><a href="https://opendao.io/" target="_blank" rel="noopener">OpenDAO</a> · Remote</h4>
+      <ul><li>Built DeFi protocols, token money markets, NFT and airdrop contracts with their front ends and APIs.</li></ul></div>
+    <div class="job"><time>Jan 2021 – May 2021</time><h3>Full Stack Developer</h3><h4><a href="https://www.somish.com" target="_blank" rel="noopener">Somish Blockchain Labs</a> · New Delhi</h4>
+      <ul><li>Worked on private-chain invoice factoring and PlotX, and developed ERC20 contracts.</li></ul></div>
+    <div class="job"><time>Jan 2018 – Nov 2020</time><h3>Software Engineer</h3><h4><a href="https://www.i2ifunding.com/" target="_blank" rel="noopener">i2i Funding</a> · Noida</h4>
+      <ul><li>Built features for a peer-to-peer lending platform.</li></ul></div>
+  </div>
+</div></section>
+
+<section class="alt" id="skills"><div class="wrap">
+  <div class="eyebrow">Skills</div>
+  <h2>My toolkit</h2>
+  <div class="grid">
+    <div class="card"><h3>AI</h3><div class="tags"><span>LangChain</span><span>LangGraph</span><span>Google ADK</span><span>MCP</span><span>Claude SDK</span><span>OpenAI</span><span>Gemini</span><span>Vector search</span><span>Context engineering</span><span>Guardrails</span></div></div>
+    <div class="card"><h3>Web and backend</h3><div class="tags"><span>Node.js</span><span>NestJS</span><span>Express</span><span>React</span><span>Next.js</span><span>Angular</span><span>MongoDB</span><span>MySQL</span><span>Redis</span><span>GraphQL</span><span>Electron</span><span>Socket.io</span></div></div>
+    <div class="card"><h3>Blockchain</h3><div class="tags"><span>Solidity</span><span>Web3.js</span><span>Ethers.js</span><span>Hardhat</span><span>SubGraph</span><span>IPFS</span><span>Besu</span><span>Hedera</span><span>DID/VC</span></div></div>
+    <div class="card"><h3>Languages</h3><div class="tags"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Core Java</span><span>Solidity</span></div></div>
+    <div class="card"><h3>Cloud, testing and tools</h3><div class="tags"><span>AWS</span><span>GCP</span><span>Docker</span><span>Nginx</span><span>PM2</span><span>Git</span><span>Jest</span><span>Supertest</span><span>OpenAPI</span></div></div>
+    <div class="card"><h3>Education</h3><p><b>B.Tech, Computer Science &amp; Engineering</b><br>Dr. APJ Abdul Kalam Technical University (GNIOT, Greater Noida), 2013 – 2017</p><p style="margin-top:12px">I speak English and Hindi.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="eyebrow">Contact</div>
+  <h2>Let's build something</h2>
+  <p>Have a role or a project in mind? Get in touch.</p>
+  <div class="btns">
+    <a class="btn main" href="https://www.linkedin.com/in/vineet-yadav-309616115/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    <a class="btn" href="https://github.com/vineet-roy" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Vineet Kumar</footer>
+</body>
+</html>
